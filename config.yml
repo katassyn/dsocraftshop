@@ -1,0 +1,16 @@
+# DSOCraftShop Configuration
+
+# API Settings
+api:
+  # API URL for the shop system
+  url: "https://dsocraft.pl/api/plugin.php"
+  
+  # API Key for authentication
+  # IMPORTANT: Replace this with your actual API key
+  key: "YOUR_API_KEY_HERE"
+
+# Interval (in seconds) to check for new orders
+check-interval: 60
+
+# Enable debug mode for additional logging
+debug: false

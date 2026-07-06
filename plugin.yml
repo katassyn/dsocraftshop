@@ -1,0 +1,22 @@
+name: DSOCraftShop
+main: pl.dsocraft.shop.DSOCraftShop
+version: 1.0
+api-version: 1.16
+description: Shop plugin for DSOCraft server
+author: DSOCraft
+commands:
+  shop:
+    description: Admin commands for DSOCraft Shop
+    usage: /shop [check|reload]
+    permission: dsocraft.shop.admin
+  ranks:
+    description: Opens the ranks GUI
+    usage: /ranks
+    permission: dsocraft.shop.ranks
+permissions:
+  dsocraft.shop.admin:
+    description: Allows access to admin commands
+    default: op
+  dsocraft.shop.ranks:
+    description: Allows access to the ranks GUI
+    default: true
